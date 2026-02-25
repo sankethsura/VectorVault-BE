@@ -1,0 +1,38 @@
+# Core
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic[email]==2.10.4
+pydantic-settings==2.7.1
+
+# Database
+motor==3.7.0
+pymongo==4.10.1
+
+# Auth
+bcrypt==4.2.1
+python-jose[cryptography]==3.3.0
+python-multipart==0.0.20
+google-auth==2.37.0
+requests==2.32.3
+
+# AI / Vector
+openai==1.58.1
+pinecone-client==5.0.1
+
+# Storage
+boto3==1.35.86
+
+# Queue
+redis==5.2.1
+rq==2.1.0
+
+# Utilities
+python-dotenv==1.0.1
+httpx==0.28.1
+tenacity==9.0.0
+
+# Logging
+structlog==24.4.0
+
+# Dev
+watchdog==6.0.0
